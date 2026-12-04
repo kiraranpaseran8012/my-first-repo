@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TABI NOTE — 旅の記録アプリ</title>
+<style>
+  :root{--ink:#1f2937;--muted:#6b7280;--accent:#0f766e;--line:#e5e7eb}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Yu Gothic UI","Hiragino Kaku Gothic ProN",system-ui,-apple-system,sans-serif;
+    background:linear-gradient(160deg,#f3efe8,#e7ece4);min-height:100vh;
+    display:flex;align-items:center;justify-content:center;padding:24px;color:var(--ink);
+  }
+  .wrap{max-width:560px;width:100%;text-align:center}
+  h1{font-size:26px;font-weight:800;letter-spacing:.02em}
+  .sub{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.7}
+  .cards{display:grid;gap:14px;margin-top:30px}
+  a.card{
+    display:block;text-decoration:none;color:inherit;background:#fff;
+    border:1px solid var(--line);border-radius:16px;padding:20px 22px;text-align:left;
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  a.card:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(15,118,110,.14);border-color:#a7d8d0}
+  .card .t{font-size:16px;font-weight:800;display:flex;align-items:center;gap:8px}
+  .card .d{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.6}
+  .arrow{margin-left:auto;color:var(--accent);font-weight:800}
+  .foot{font-size:11px;color:#9ca3af;margin-top:26px}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>TABI NOTE</h1>
+    <p class="sub">旅を残す。旅をつなぐ。<br>観光記録アプリ コンセプトプロトタイプ</p>
+
+    <div class="cards">
+      <a class="card" href="prototype.html">
+        <div class="t">📱 プロトタイプ<span class="arrow">→</span></div>
+        <div class="d">タイムライン／地図ルート／追体験の再生／公開範囲設定</div>
+      </a>
+      <a class="card" href="requirements-draft.html">
+        <div class="t">📄 要件定義ドラフト<span class="arrow">→</span></div>
+        <div class="d">コア体験・機能（MVP）・形態と技術・役割分担</div>
+      </a>
+    </div>
+
+    <div class="foot">12/6 ミーティング用</div>
+  </div>
+</body>
+</html>
